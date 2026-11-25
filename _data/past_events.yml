@@ -1,3 +1,25 @@
+- address: ''
+  description: ''
+  eventdate: 11/25/2026
+  eventday: '25'
+  eventmonthyear: November 2026
+  eventtime: 01:51 PM
+  eventweekday: Wed
+  heading: ''
+  sortdate: 1795632660
+  venue: ''
+- address: 1100 Sumter Street, Columbia, SC
+  description: Members of NCBO join the musicians of Trinity Episcopal Cathedral in
+    Columbia, SC for a Vespers service featuring baroque music for voices and instruments.
+  eventdate: 11/15/2026
+  eventday: '15'
+  eventmonthyear: November 2026
+  eventtime: 04:00 PM
+  eventweekday: Sun
+  heading: Bach Vespers at Trinity Cathedral
+  mapurl: https://maps.app.goo.gl/NapToeDYhMRCw4qt5
+  sortdate: 1794776400
+  venue: Trinity Episcopal Cathedral
 - address: 2310 Augusta Street, Greenville, SC
   description: Marlon Hurst directs Mozart Missa Brevis in D minor, K.65
   eventdate: 11/08/2026
