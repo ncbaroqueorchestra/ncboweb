@@ -169,10 +169,14 @@
   sortdate: 1801429200
   venue: Trinity Episcopal Cathedral
 - address: 310 Exploration Blvd., Denver, NC
-  description: Fun and exciting chamber music performed by Frances Blaker, recorder,
-    David Wilson, violin, Barbara Krumdieck, cello, and Barbara Weiss, harpsichord.
-    The concert will be held at the Event Center at Twin Mills Club, contact the concierge
-    at 704 585-8780 for tickets.
+  description: 'Fun and exciting chamber music by Bach, Vivaldi, and others performed
+    by Frances Blaker, recorder, David Wilson, violin, Barbara Krumdieck, cello, and
+    Barbara Weiss, harpsichord. The concert will be held at the Event Center at Twin
+    Mills Club, contact the concierge at 704 585-8780 for tickets.
+
+
+    Sisters Frances Blaker and Barbara Krumdieck founded Ensemble Vermillian when
+    they were 19 and 20 years old!'
   eventdate: 02/05/2027
   eventday: '5'
   eventmonthyear: February 2027
@@ -182,10 +186,31 @@
   mapurl: https://maps.app.goo.gl/MEbRUHsXMG54fcWa6
   sortdate: 1801861200
   venue: Trilogy at Lake Norman
+- address: 100 N. Main Street, Davidson, NC
+  description: "This concert by Ensemble Vermillian (Frances Blaker, recorder, David\
+    \ Wilson, violin, Barbara Krumdieck, cello, and Barbara Weiss, harpsichord) features\
+    \ music of JS Bach, CPE Bach, Vivaldi, Caldara, and Cazzati. The concert takes\
+    \ place in Lingle Chapel (the entrance is on Main Street). \n\nFree concert -\
+    \ donations appreciated.\n\nSisters Frances Blaker and Barbara Krumdieck founded\
+    \ Ensemble Vermillian when they were 19 and 20 years old!"
+  eventdate: 02/06/2027
+  eventday: '6'
+  eventmonthyear: February 2027
+  eventtime: 07:00 PM
+  eventweekday: Sat
+  heading: NCBO presents Ensemble Vermillian
+  mapurl: https://maps.app.goo.gl/EoMzHQ1NU3rE9FmG9
+  sortdate: 1801958400
+  venue: Davidson College Presbyterian Church
 - address: 307 W Gay Street, Lancaster, SC
-  description: 'A fun program of chamber music performed by Ensemble Vermillian: Frances
-    Blaker, recorder, David Wilson, violin, Barbara Krumdieck, cello, and Barbara
-    Weiss, harpsichord.'
+  description: 'Fun and exciting chamber music by Bach, Vivaldi, and others performed
+    by Frances Blaker, recorder, David Wilson, violin, Barbara Krumdieck, cello, and
+    Barbara Weiss, harpsichord. The concert will be held at the Event Center at Twin
+    Mills Club, contact the concierge at 704 585-8780 for tickets.
+
+
+    Sisters Frances Blaker and Barbara Krumdieck founded Ensemble Vermillian when
+    they were 19 and 20 years old!'
   eventdate: 02/07/2027
   eventday: '7'
   eventdetailsurl: http://lcshp.org/cultural-arts-center-concerts-events
