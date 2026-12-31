@@ -1,161 +1,3 @@
-- address: 2619 Augusta St, Greenville, SC 29605
-  description: The SC Bach Choir and Soloists, along with the NC Baroque Orchestra
-    (NCBO), will perform "Masterworks for Advent" featuring the music of J.S. Bach
-    and Vivaldi. The opening motet, "Komm, Jesu, komm," features a double choir singing
-    intertwined harmonies and taking turns with the stunning melodies for which Bach's
-    choral music is perhaps best known. Carrera Stamile, SC Bach's first Young Artist
-    Competition winner, will join the NCBO to perform a mandolin concerto by Vivaldi.
-    Ms. Stamile, an undergraduate student at Converse University, is a virtuosic talent,
-    with the musicality and professionalism of a performer far beyond her years. To
-    close the concert, the SC Bach Choir and soloists will perform one of Bach's most
-    famous cantatas, "Wachet auf, ruft uns die Stimme," also known as "Sleepers, awake"
-    in English.
-  eventdate: 12/04/2026
-  eventday: '4'
-  eventmonthyear: December 2026
-  eventtime: 07:00 PM
-  eventweekday: Fri
-  heading: NCBO with SC Bach
-  mapurl: https://maps.app.goo.gl/q8KdHRmp3uTZWAuD8
-  sortdate: 1796428800
-  ticketurl: https://ti.to/sc-bach/masterworks-for-advent-2026
-  venue: St. Michael Lutheran Church
-- address: 10 W Liberty St, York, SC 29745
-  description: The SC Bach Choir and Soloists, along with the NC Baroque Orchestra
-    (NCBO), will perform "Masterworks for Advent" featuring the music of J.S. Bach
-    and Vivaldi. The opening motet, "Komm, Jesu, komm," features a double choir singing
-    intertwined harmonies and taking turns with the stunning melodies for which Bach's
-    choral music is perhaps best known. Carrera Stamile, SC Bach's first Young Artist
-    Competition winner, will join the NCBO to perform a mandolin concerto by Vivaldi.
-    Ms. Stamile, an undergraduate student at Converse University, is a virtuosic talent,
-    with the musicality and professionalism of a performer far beyond her years. To
-    close the concert, the SC Bach Choir and soloists will perform one of Bach's most
-    famous cantatas, "Wachet auf, ruft uns die Stimme," also known as "Sleepers, awake"
-    in English.
-  eventdate: 12/05/2026
-  eventday: '5'
-  eventmonthyear: December 2026
-  eventtime: 07:00 PM
-  eventweekday: Sat
-  heading: NCBO with SC Bach
-  mapurl: https://maps.app.goo.gl/pyTq4we8wW7vHuUHA
-  sortdate: 1796515200
-  ticketurl: https://ti.to/sc-bach/masterworks-for-advent-2026
-  venue: First Presbyterian Church
-- address: 141 Advent St, Spartanburg, SC 29302
-  description: The SC Bach Choir and Soloists, along with the NC Baroque Orchestra
-    (NCBO), will perform "Masterworks for Advent" featuring the music of J.S. Bach
-    and Vivaldi. The opening motet, "Komm, Jesu, komm," features a double choir singing
-    intertwined harmonies and taking turns with the stunning melodies for which Bach's
-    choral music is perhaps best known. Carrera Stamile, SC Bach's first Young Artist
-    Competition winner, will join the NCBO to perform a mandolin concerto by Vivaldi.
-    Ms. Stamile, an undergraduate student at Converse University, is a virtuosic talent,
-    with the musicality and professionalism of a performer far beyond her years. To
-    close the concert, the SC Bach Choir and soloists will perform one of Bach's most
-    famous cantatas, "Wachet auf, ruft uns die Stimme," also known as "Sleepers, awake"
-    in English.
-  eventdate: 12/06/2026
-  eventday: '6'
-  eventmonthyear: December 2026
-  eventtime: 07:30 PM
-  eventweekday: Sun
-  heading: NCBO with SC Bach
-  mapurl: https://maps.app.goo.gl/pmAkA2CpnsWhNkgEA
-  sortdate: 1796603400
-  ticketurl: https://ti.to/sc-bach/masterworks-for-advent-2026
-  venue: Episcopal Church of the Advent
-- address: 2101 N. Herritage St., Kinston, NC
-  description: NCBO joins the Kinston/Lenoir Community Chorus, under the direction
-    of Jane Cain, for George Frideric Handel's beloved oratorio "Messiah."
-  eventdate: 12/07/2026
-  eventday: '7'
-  eventmonthyear: December 2026
-  eventtime: 07:00 PM
-  eventweekday: Mon
-  heading: Handel's Messiah in Kinston
-  mapurl: https://maps.app.goo.gl/Bygw98g11YHBoyd56
-  sortdate: 1796688000
-  venue: First Presbyterian Church
-- address: 1100 Sumter Street, Columbia, SC
-  description: 'George Frideric Handel''s beloved oratorio "Messiah," with the choirs
-    and soloists of Trinity Episcopal Cathedral in Columbia, SC. '
-  eventdate: 12/12/2026
-  eventday: '12'
-  eventmonthyear: December 2026
-  eventtime: 06:30 PM
-  eventweekday: Sat
-  heading: Handel's Messiah in Columbia, SC
-  mapurl: https://maps.app.goo.gl/yy26jWCgFNM7yfAm7
-  sortdate: 1797118200
-  ticketurl: https://www.eventbrite.com/e/handels-messiah-saturday-december-12-630pm-tickets-1999043123796
-  venue: Trinity Episcopal Cathedral
-- address: 1100 Sumter Street, Columbia, SC
-  description: NCBO joins the choir and soloists of Trinity Cathedral for Handel's
-    beloved oratorio "Messiah."
-  eventdate: 12/13/2026
-  eventday: '13'
-  eventmonthyear: December 2026
-  eventtime: 04:00 PM
-  eventweekday: Sun
-  heading: Handel's Messiah in Columbia
-  mapurl: https://maps.app.goo.gl/X6aRQdKDo5UtW3WJ8
-  sortdate: 1797195600
-  ticketurl: https://www.eventbrite.com/e/handels-messiah-sunday-december-13-400pm-tickets-1999298025213
-  venue: Trinity Episcopal Cathedral
-- address: 207 W John St, Matthews, NC 28105
-  description: 'The NCBO Chamber players bring an evening of festive music for recorders
-    and violins! Music by Corelli, Telemann and more!
-
-
-    Free concert, donations gratefully accepted.'
-  eventdate: 12/17/2026
-  eventday: '17'
-  eventmonthyear: December 2026
-  eventtime: 07:00 PM
-  eventweekday: Thu
-  heading: 'Celebrate the Season: NCBO Chamber Players'
-  mapurl: https://maps.app.goo.gl/iZJKkiW1tPDSGdgg9
-  sortdate: 1797552000
-  venue: Matthews Presbyterian Church
-- address: 307 W Gay Street, Lancaster, SC
-  description: Festive chamber music for strings and recorders!
-  eventdate: 12/18/2026
-  eventday: '18'
-  eventdetailsurl: http://lcshp.org/cultural-arts-center-concerts-events
-  eventmonthyear: December 2026
-  eventtime: 06:30 PM
-  eventweekday: Fri
-  heading: 'Celebrate the Season: NCBO Chamber Players'
-  mapurl: https://maps.app.goo.gl/FztKz59k5fwsgcGf7
-  sortdate: 1797636600
-  venue: Lancaster Cultural Arts Center
-- address: 325 Bull Street, Savannah, GA
-  description: Festive baroque chamber music in the beautiful St. John Church in Savannah.
-  eventdate: 12/20/2026
-  eventday: '20'
-  eventdetailsurl: https://stjohnssav.org
-  eventmonthyear: December 2026
-  eventtime: 04:00 PM
-  eventweekday: Sun
-  heading: 'Music of J.S. Bach and Kuhnau: NCBO Chamber Players'
-  mapurl: https://maps.app.goo.gl/cPZAFrrswAzBmNjW9
-  sortdate: 1797800400
-  ticketurl: https://stjohnssav.org/sjc-events/4-p-m-music-on-madison-square-st-johns-choir-christmas-concert/?occurrence=2026-12-20&time=1797782400
-  venue: St. John Church (Episcopal)
-- address: 520 Summit Street, Winston-Salem
-  description: Performances of baroque chamber music preceding three Christmas Eve
-    services, 2:30, 4:30, and 10:30pm, at the lovely St. Paul's Episcopal Church in
-    Winston-Salem.
-  eventdate: 12/24/2026
-  eventday: '24'
-  eventdetailsurl: https://www.stpaulsws.org
-  eventmonthyear: December 2026
-  eventtime: 02:30 PM
-  eventweekday: Thu
-  heading: Christmas Eve Music in Winston-Salem
-  mapurl: https://maps.app.goo.gl/CeSTJM9Ugn5TRqZh7
-  sortdate: 1798140600
-  venue: St. Paul's Episcopal Church
 - address: 1100 Sumter Street, Columbia, SC
   description: NCBO joins the musicians of Trinity Cathedral for a Vespers service
     featuring Bach's cantata "Ich habe genug," BWV 82.
@@ -187,20 +29,26 @@
   sortdate: 1801861200
   venue: Trilogy at Lake Norman
 - address: 100 N. Main Street, Davidson, NC
-  description: "This concert by Ensemble Vermillian (Frances Blaker, recorder, David\
-    \ Wilson, violin, Barbara Krumdieck, cello, and Barbara Weiss, harpsichord) features\
-    \ music of JS Bach, CPE Bach, Vivaldi, Caldara, and Cazzati. The concert takes\
+  description: "NCBO presents Ensemble Vermillian (Frances Blaker, recorder, David\
+    \ Wilson, violin, Barbara Krumdieck, cello, and Barbara Weiss, harpsichord) in\
+    \ \"Music of Joy ~ Musica di gioia ~ Freudensmusik.\" The concert features joyful\
+    \ music of J.S. Bach, Caldara, Vivaldi, Cazzati & C.P.E. Bach. The concert takes\
     \ place in Lingle Chapel (the entrance is on Main Street). \n\nFree concert -\
-    \ donations appreciated.\n\nSisters Frances Blaker and Barbara Krumdieck founded\
-    \ Ensemble Vermillian when they were 19 and 20 years old!"
+    \ donations for the musicians are appreciated. https://www.ncbaroqueorchestra.org/\n\
+    Questions? ncbaroqueorchestra@gmail.com\n\nNCBO received a 2026-2027 Operating\
+    \ Grant that is made possible thanks to funding from the City of Charlotte, Mecklenburg\
+    \ County, the North Carolina Arts Council, a division of the Department of Natural\
+    \ and Cultural Resources, Foundation for the Carolinas, and the Arts & Science\
+    \ Council.”\n\nSisters Frances Blaker and Barbara Krumdieck founded Ensemble Vermillian\
+    \ when they were 19 and 20 years old!"
   eventdate: 02/06/2027
   eventday: '6'
   eventmonthyear: February 2027
-  eventtime: 07:00 PM
+  eventtime: 03:00 PM
   eventweekday: Sat
   heading: NCBO presents Ensemble Vermillian
   mapurl: https://maps.app.goo.gl/EoMzHQ1NU3rE9FmG9
-  sortdate: 1801958400
+  sortdate: 1801944000
   venue: Davidson College Presbyterian Church
 - address: 307 W Gay Street, Lancaster, SC
   description: 'Fun and exciting chamber music by Bach, Vivaldi, and others performed
